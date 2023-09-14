@@ -10,32 +10,23 @@ This is the container for a neural network and all its layers.
 
 Next, the following layer types are available:
 
-```plaintext
-conv2d_layer_type
-conv3d_layer_type
-
-maxpool2d_layer_type
-maxpool3d_layer_type
-
-full_layer_type
-```
+* [`conv2d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Convolution-layers/conv2d_layer_type)
+* [`conv3d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Convolution-layers/conv3d_layer_type) 
+* `maxpool2d_layer_type`
+* `maxpool3d_layer_type`
+* `full_layer_type`
 
 Note: additional layers are also made available, but should not be required to use, as ATHENA handles and inserts them internally where needed in a netwok:
 
-```plaintext
-input1d_layer_type
-input3d_layer_type
-input4d_layer_type
-
-flatten2d_layer_type
-flatten3d_layer_type
-```
+* `input1d_layer_type`
+* `input3d_layer_type`
+* `input_4d_layer_type`
+* `flatten2d_layer_type`
+* `flatten3d_layer_type`
 
 # Optimisation types
 
-There exist a set of derived types that are used to store the optimisation parameters and procedures, in addition to the training metrics. These types are
+There exist a set of derived types that are used to store the optimisation parameters and procedures, in addition to the training metrics. These types are:
 
-```plaintext
-optimiser_type
-metric_dict_type
-```
+* `optimiser_type`
+* `metric_dict_type`
