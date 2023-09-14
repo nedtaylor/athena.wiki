@@ -1,5 +1,3 @@
-# 2D Convolution
-
 ```plaintext
 conv2d_layer_type(
    input_shape=None,
