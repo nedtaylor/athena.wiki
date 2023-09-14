@@ -1,15 +1,8 @@
 ```plaintext
 dropblock2d_layer_type(
    input_shape=None,
-   num_filters=32,
-   kernel_size=3,
-   stride=1,
-   padding="valid",
-   activation_function="none",
-   activation_scale=1.0,
-   kernel_initialiser=empty,
-   bias_initialiser=empty,
-   calc_input_gradients=.true,,
+   rate,
+   block_size
 )
 ```
 
