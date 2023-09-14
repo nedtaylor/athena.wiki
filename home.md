@@ -6,6 +6,6 @@ The ATHENA library, once installed and pointed to in the compilation command, ca
 use athena
 ```
 
-A list of derived types provided by the ATHENA library can be found here.
+A list of derived types provided by the ATHENA library can be found [here](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types).
 
-A list of procedures provided by the ATHENA library can be found here.
+A list of procedures provided by the ATHENA library can be found [here](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Procedures).
