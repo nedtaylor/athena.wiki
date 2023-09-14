@@ -8,7 +8,7 @@ dropblock2d_layer_type(
 
 The `dropblock2d_layer_type` derived type provides a 2D DropBlock layer. DropBlock layers are modified Dropout layers that are optimised for convolution layers to take advantage of the spatial correlation of such data.
 
-This layer creates a DropBlock layer that applies a mask to the input data to drop random blocks and pass this to the output.
+This layer creates a DropBlock layer that applies a mask to the input data to drop random blocks and pass this to the output. The same mask is applied to each sample in a batch. A unique mask is generated for every new batch iteration.
 
 #### Arguments
 
