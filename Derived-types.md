@@ -11,7 +11,10 @@ This is the container for a neural network and all its layers.
 Next, the following layer types are available:
 
 * [`conv2d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Convolution-layers/conv2d_layer_type)
-* [`conv3d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Convolution-layers/conv3d_layer_type) 
+* [`conv3d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Convolution-layers/conv3d_layer_type)
+* `dropout_layer_type`
+* `dropblock2d_layer_type`
+* `dropblock3d_layer_type`
 * `maxpool2d_layer_type`
 * `maxpool3d_layer_type`
 * `full_layer_type`
