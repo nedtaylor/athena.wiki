@@ -10,6 +10,6 @@ The activation (transfer) functions currently available within the ATHENA librar
 * **tanh**
 * **none**
 
-Most of them can employ a scaling factor.
+Most of them employ a scaling factor that can be set manually, but defaults to `1.0`.
 
 Definitions of these different forms of normalisation can be found at either [Keras](https://keras.io/api/layers/activations/), <span dir="">o</span>r many other places online.
