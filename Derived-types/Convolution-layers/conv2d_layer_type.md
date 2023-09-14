@@ -9,7 +9,7 @@ conv2d_layer_type(
    activation_scale=1.0,
    kernel_initialiser=empty,
    bias_initialiser=empty,
-   calc_input_gradients=.true,,
+   calc_input_gradients=.true.
 )
 ```
 
