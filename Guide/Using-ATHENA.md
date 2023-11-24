@@ -1,5 +1,3 @@
-NOT YET MADE
-
 This page details how to setup up and initialise a network model within a Fortran program using the ATHENA library.
 
 As discussed elsewhere, the ATHENA library can be imported using
@@ -24,7 +22,7 @@ To add layers to the network, we need to call the following procedure
 call network%add(LAYER_TYPE)
 ```
 
-where `LAYER_TYPE` is the chosen type of the layer. The list of available layer derived types can be found \[here\](derived-types).
+where `LAYER_TYPE` is the chosen type of the layer. The list of available layer derived types can be found [here](derived-types).
 
 Here is an example of setting up a simple 3-layer dense/full neural network, with two layers being hidden layers (the first with 10 neurons, and the second with 2).
 
@@ -47,7 +45,7 @@ We then need to initialise the learning rate parameter within the optimiser.
 optimiser % learning_rate = 0.01
 ```
 
-For a more detailed description for the optimiser derived type and its parameters can be found \[here\](guide/learning-parameters).
+For a more detailed description for the optimiser derived type and its parameters can be found [here](guide/learning-parameters).
 
 We now have the minimum of what is needed to compile our network.
 
