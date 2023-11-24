@@ -17,7 +17,7 @@ Learning parameters currently include learning rate, momentum-based learning, re
 
 #### Arguments
 
-* **method**: one of none, `momentum`, `nesterov`, and `adam` (**NOT YET IMPLEMENTED**). Optimisation method to be applied to all learnable model layers.
+* **method**: one of `"none"`, `"momentum"`, `"nesterov"`, and `"adam"` (**NOT YET IMPLEMENTED**). Optimisation method to be applied to all learnable model layers.
 * **learning_rate**: A real scalar. The rate of learning applied to the weights.
 * **momentum**: A real scalar. The momentum applied to the learning.
 * **regularise**: Boolean whether to apply regularisation methods
