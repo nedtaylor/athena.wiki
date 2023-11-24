@@ -31,5 +31,5 @@ Note: additional layers are also made available, but should not be required to u
 
 There exist a set of derived types that are used to store the optimisation parameters and procedures, in addition to the training metrics. These types are:
 
-* `optimiser_type`
+* [`optimiser_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/optimiser_type)
 * `metric_dict_type`
