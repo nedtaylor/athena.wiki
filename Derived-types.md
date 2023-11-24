@@ -12,12 +12,12 @@ Next, the following layer types are available:
 
 * [`conv2d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Convolution-layers/conv2d_layer_type)
 * [`conv3d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Convolution-layers/conv3d_layer_type)
-* `dropout_layer_type`
-* `dropblock2d_layer_type`
-* `dropblock3d_layer_type`
+* [`dropout_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Dropout-layers/dropout_layer_type)
+* [`dropblock2d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Dropout-layers/dropblock2d_layer_type)
+* [`dropblock3d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Dropout-layers/dropblock3d_layer_type)
 * `maxpool2d_layer_type`
 * `maxpool3d_layer_type`
-* `full_layer_type`
+* [`full_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Fully-Connected-layers/full_layer_type)
 
 Note: additional layers are also made available, but should not be required to use, as ATHENA handles and inserts them internally where needed in a netwok:
 
