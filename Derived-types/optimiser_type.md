@@ -1,5 +1,5 @@
 ```plaintext
-optimiser_layer_type(
+optimiser_type(
    method=None,
    learning_rate=None,
    momentum=0.0,
