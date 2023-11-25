@@ -23,7 +23,7 @@ This layer creates a convolution kernel that is convolved with the layer input t
 * **num_filters**: Integer. The number of output filters in the convolution (i.e. the number of output channels).
 * **kernel_size**: An integer or 1D-array of 2 integers. Specifies the width and depth of the convolution kernel. Providing a scalar integer specifies the same value for all dimensions. `Default = 3`.
 * **stride**: An integer or 1D-array of 2 integers. Specifies the strides of the convolution along each spatial dimension. Providing a scalar integer specifies the same value for all dimensions. `Default = 1`.
-* **padding**: one of `"valid"`, `"full"`, `"circular"`, `"reflection"`, or `"replication"`. Padding method assumed of the input data. **_WARNING:_** the input data must be padded before being passed to the network. This can be done using the `pad_data` procedure.
+* **padding**: one of `"valid"`, `"full"`, `"circular"`, `"reflection"`, or `"replication"`. Padding method assumed of the input data. **_WARNING:_** the input data must be padded before being passed to the network. This can be done using the [`pad_data`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/procedures/pad_data) procedure.
 * **activation_function**: Activation function for the layer (see [Activation Functions](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/activation-functions)).
 * **activation_scale**: A real scalar. Defaults to `1.0`.
 * **kernel_initialiser**: Initialiser for the kernel weights (see [Initialisers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/initialisers)).
