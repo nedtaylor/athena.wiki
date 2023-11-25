@@ -1,5 +1,5 @@
 ```plaintext
-conv2d_layer_type(
+shuffle(
    data=None
    label=None,
    dim=None,
