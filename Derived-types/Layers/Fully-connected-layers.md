@@ -1,1 +1,1 @@
-* `full_layer_type`
+* [`full_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Fully-connected-layers/full_layer_type)
