@@ -8,18 +8,12 @@ The following layer types are available:
 * [Regularisation layers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Regularisation_layers)
 * [Reshaping layers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Reshaping_layers) (automatic)
 
-
 ## List of all layers
 
 ### Convolution layers
 
 * [`conv2d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Convolution-layers/conv2d_layer_type)
 * [`conv3d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Convolution-layers/conv3d_layer_type)
-
-### Flatten layers
-
-* `flatten2d_layer_type`
-* `flatten3d_layer_type`
 
 ### Fully connected layers
 
@@ -53,3 +47,5 @@ The following layer types are available:
 
 * `flatten1d_layer_type`
 * `flatten2d_layer_type`
+* `flatten3d_layer_type`
+* `flatten4d_layer_type`
