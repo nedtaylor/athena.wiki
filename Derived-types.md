@@ -27,9 +27,13 @@ Note: additional layers are also made available, but should not be required to u
 * `flatten2d_layer_type`
 * `flatten3d_layer_type`
 
-# Optimisation types
+# Optimiser and associated types
 
 There exist a set of derived types that are used to store the optimisation parameters and procedures, in addition to the training metrics. These types are:
 
-* [`optimiser_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/optimiser_type)
+* [`base_optimiser_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/base_optimiser_type)
+* [`sgd_optimiser_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/sgd_optimiser_type)
+* [`rmsprop_optimiser_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/rmsprop_optimiser_type)
+* [`adagrad_optimiser_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/adagrad_optimiser_type)
+* [`adam_optimiser_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/adam_optimiser_type)
 * `metric_dict_type`
