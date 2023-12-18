@@ -8,7 +8,6 @@ The following layer types are available:
 * [Regularisation layers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Regularisation_layers)
 * [Reshaping layers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Reshaping_layers) (automatic)
 
----
 
 ## List of all layers
 
