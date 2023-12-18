@@ -8,24 +8,15 @@ This is the container for a neural network and all its layers.
 
 # Layer Types
 
-Next, the following layer types are available:
+The followin layer types are available:
 
-* [`conv2d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Convolution-layers/conv2d_layer_type)
-* [`conv3d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Convolution-layers/conv3d_layer_type)
-* [`dropout_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Dropout-layers/dropout_layer_type)
-* [`dropblock2d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Dropout-layers/dropblock2d_layer_type)
-* [`dropblock3d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Dropout-layers/dropblock3d_layer_type)
-* `maxpool2d_layer_type`
-* `maxpool3d_layer_type`
-* [`full_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Fully-Connected-layers/full_layer_type)
-
-Note: additional layers are also made available, but should not be required to use, as ATHENA handles and inserts them internally where needed in a netwok:
-
-* `input1d_layer_type`
-* `input3d_layer_type`
-* `input_4d_layer_type`
-* `flatten2d_layer_type`
-* `flatten3d_layer_type`
+* [Convolution layers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Convolution_layers)
+* [Fully connected layers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Fully_Connected_layers) (aka dense layers)
+* [Input layers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Input_layers) (automated)
+* [Normalisation layers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Normalisation_layers)
+* [Pooling layers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Pooling_layers)
+* [Regularisation layers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Regularisation_layers)
+* [Reshaping layers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Reshaping_layers) (automatic)
 
 # Optimiser and associated types
 
