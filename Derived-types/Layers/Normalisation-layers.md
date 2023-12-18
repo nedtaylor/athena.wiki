@@ -1,0 +1,2 @@
+* [`batchnorm2d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Normalisation-layers/batchnorm2d_layer_type)
+* [`batchnorm3d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Normalisation-layers/batchnorm3d_layer_type)
