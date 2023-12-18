@@ -1,5 +1,6 @@
 The initialisers currently available within the ATHENA library are:
 
+* **gaussian**
 * **glorot_uniform**
 * **glorot_normal**
 * **he_uniform**
