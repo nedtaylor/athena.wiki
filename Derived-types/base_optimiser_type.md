@@ -1,6 +1,6 @@
 ```plaintext
 base_optimiser_type(
-   learning_rate=None,
+   learning_rate=0.01,
    num_params=0.0,
    regulariser=None,
    clip_dict,
