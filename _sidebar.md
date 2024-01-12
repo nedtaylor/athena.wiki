@@ -19,7 +19,6 @@
 
 </details>
 
----
 
 ## [Optimisers](optimisers)
 - [Stochastic Gradient Descent](derived-types/optimisers/sgd_optimiser_type)
@@ -27,7 +26,6 @@
 - [Adam](derived-types/optimisers/adam_optimiser_type)
 - [AdaGrad](derived-types/optimisers/adagrad_optimiser_type)
 
----
 
 ## [Preprocessing](procedures)
 - [Padding](procedures/pad_data)
@@ -36,4 +34,4 @@
 
 ---
 
-- [Sidebar](\_sidebar)
+[Sidebar](\_sidebar)
