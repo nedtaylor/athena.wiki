@@ -8,8 +8,7 @@
 
 ---
 
-## [Layers](derived-types/layers)
-<details><summary>All layers</summary>
+## [Layers](derived-types/layers) <details><summary>(expand)</summary>
 
 * [Convolution layers](derived-types/layers/convolution-layers)
 * [Fully connected layers](derived-types/layers/fully-connected-layers)
