@@ -24,7 +24,9 @@
 </details>
 
 <details>
-<summary>### [Optimisers](optimisers)</summary>
+<summary>
+### [Optimisers](optimisers)
+</summary>
 
 - [Stochastic Gradient Descent](derived-types/optimisers/sgd_optimiser_type)
 - [RMSprop](derived-types/optimisers/rmsprop_optimiser_type)
