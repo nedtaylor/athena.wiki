@@ -1,11 +1,3 @@
-<style>
-  details summary {
-    display: inline-block;
-    font-size: 40px;
-    font-weight: bold;
-    cursor: pointer;
-  }
-</style>
 
 ## [Home](home)
 
@@ -36,7 +28,7 @@
 
 </details>
 
-<details><summary>[Preprocessing](procedures)</summary>
+<details><summary>**[Preprocessing](procedures)**</summary>
 
 - [Padding](procedures/pad_data)
 - [Shuffling](procedures/shuffle)
