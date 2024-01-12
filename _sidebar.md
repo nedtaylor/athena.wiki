@@ -9,7 +9,7 @@
 ---
 
 ## [Layers](derived-types/layers)
-<details><summary>(expand)</summary>
+<details><summary></summary>
 
 - [Convolution layers](derived-types/layers/convolution-layers)
 - [Fully connected layers](derived-types/layers/fully-connected-layers)
