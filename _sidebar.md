@@ -20,16 +20,23 @@
 </details>
 
 ## [Optimisers](optimisers)
+<details><summary></summary>
+
 - [Stochastic Gradient Descent](derived-types/optimisers/sgd_optimiser_type)
 - [RMSprop](derived-types/optimisers/rmsprop_optimiser_type)
 - [Adam](derived-types/optimisers/adam_optimiser_type)
 - [AdaGrad](derived-types/optimisers/adagrad_optimiser_type)
 
+</details>
 
 ## [Preprocessing](procedures)
+<details><summary></summary>
+
 - [Padding](procedures/pad_data)
 - [Shuffling](procedures/shuffle)
 - [Splitting](procedures/split)
+
+</details>
 
 ---
 
