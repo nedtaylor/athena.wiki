@@ -15,7 +15,7 @@
 <details>
 <summary>
 
-[**Layers**](derived-types/layers)
+[Layers](derived-types/layers)
 
 </summary>
 
@@ -30,7 +30,7 @@
 <details>
 <summary>
 
-[**Optimisers**](optimisers)
+[Optimisers](optimisers)
 
 </summary>
 
@@ -44,7 +44,7 @@
 <details>
 <summary>
 
-[**Preprocessing**](procedures)
+[Preprocessing](procedures)
 
 </summary>
 
