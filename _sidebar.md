@@ -25,7 +25,7 @@
 
 ---
 
-## [Preprocessing procedures](procedures)
+## [Preprocessing](procedures)
 - [Padding](procedures/pad_data)
 - [Shuffling](procedures/shuffle)
 - [Splitting](procedures/split)
