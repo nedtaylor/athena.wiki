@@ -6,6 +6,7 @@
 ## [Guide](guide)
 - [Installation](installation)
 - [How-to](guide/using-athena)
+- [Learning parameters](guide/learning-parameters)
 
 ---
 
@@ -43,3 +44,4 @@
 ---
 
 ## [Sidebar](\_sidebar)
+- [All pages](pages)
