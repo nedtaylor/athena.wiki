@@ -38,7 +38,7 @@
 
 </details>
 
-- [Initialisers](initialisers)
+[Initialisers](initialisers)
 
 ---
 
