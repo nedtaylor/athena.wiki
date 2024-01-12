@@ -9,6 +9,8 @@
 
 ---
 
+## [Derived types](derived-types)
+
 <details><summary>[Layers](derived-types/layers)</summary>
 
 - [Convolution layers](derived-types/layers/convolution-layers)
@@ -28,7 +30,7 @@
 
 </details>
 
-<details><summary>**[Preprocessing](procedures)**</summary>
+<details><summary>[Preprocessing](procedures)</summary>
 
 - [Padding](procedures/pad_data)
 - [Shuffling](procedures/shuffle)
