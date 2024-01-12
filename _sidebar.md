@@ -10,7 +10,7 @@
 
 ---
 
-## [Derived types](derived-types)
+## Features
 
 <details><summary>[**Layers**](derived-types/layers)</summary>
 
