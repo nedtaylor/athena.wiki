@@ -18,7 +18,8 @@
 
 </details>
 
-<h2><details><summary>[Optimisers](optimisers)</summary></h2>
+<details>
+<summary style="display: list-item; list-style-type: none; font-size: 18px; font-weight: bold; cursor: pointer;">[Optimisers](optimisers)</summary>
 
 - [Stochastic Gradient Descent](derived-types/optimisers/sgd_optimiser_type)
 - [RMSprop](derived-types/optimisers/rmsprop_optimiser_type)
