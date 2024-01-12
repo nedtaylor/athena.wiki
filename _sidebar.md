@@ -39,8 +39,7 @@
 
 </details>
 
-[**Initialisers**](initialisers)
-
+[**Initialisers**](initialisers)\
 [**Activation functions**](activation-functions)
 
 ---
