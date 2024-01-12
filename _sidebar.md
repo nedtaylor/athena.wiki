@@ -25,7 +25,7 @@
 
 <details>
 <summary>
-### [Optimisers](optimisers)
+<h3>[Optimisers](optimisers)</h3>
 </summary>
 
 - [Stochastic Gradient Descent](derived-types/optimisers/sgd_optimiser_type)
