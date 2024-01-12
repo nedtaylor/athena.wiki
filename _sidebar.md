@@ -23,7 +23,7 @@
 
 </details>
 
-<details><summary>[<h4>Optimisers</h4>](optimisers)</summary>
+<details><summary>[**Optimisers**](optimisers)</summary>
 
 - [Stochastic Gradient Descent](derived-types/optimisers/sgd_optimiser_type)
 - [RMSprop](derived-types/optimisers/rmsprop_optimiser_type)
@@ -35,7 +35,7 @@
 <details>
 <summary>
 
-[Preprocessing](procedures)
+[**Preprocessing**](procedures)
 
 </summary>
 
@@ -45,7 +45,7 @@
 
 </details>
 
-[Initialisers](initialisers)
+ [**Initialisers**](initialisers)
 
 ---
 
