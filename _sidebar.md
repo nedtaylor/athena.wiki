@@ -1,14 +1,13 @@
-## [Home](home)
+### [Home](home)
 
-## [Guide](guide)
+### [Guide](guide)
 
 - [Installation](installation)
 - [How-to](guide/using-athena)
 - [Learning parameters](guide/learning-parameters)
 
----
 
-## Features
+### Features
 
 <details><summary>Layers</summary>
 
@@ -43,8 +42,7 @@
 [**Initialisers**](initialisers)\
 [**Activation functions**](activation-functions)
 
----
 
-## [Sidebar](\_sidebar)
+### [Sidebar](\_sidebar)
 
-#### [All pages](pages)
+##### [All pages](pages)
