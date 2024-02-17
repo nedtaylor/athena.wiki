@@ -1,0 +1,3 @@
+* [`dropout_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Regularisation-layers/dropout_layer_type)
+* [`dropblock2d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Regularisation-layers/dropblock2d_layer_type)
+* [`dropblock3d_layer_type`](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Layers/Regularisation-layers/dropblock3d_layer_type)
