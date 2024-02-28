@@ -3,39 +3,39 @@
 ### [Guide](guide)
 
 - [Installation](installation)
-- [How-to](guide/using-athena)
-- [Learning parameters](guide/learning-parameters)
+- [How-to](using-athena)
+- [Learning parameters](learning-parameters)
 
 
 ### Features
 
 <details><summary>Layers</summary>
 
-- [All layers](derived-types/layers)
-- [Convolution layers](derived-types/layers/convolution-layers)
-- [Fully connected layers](derived-types/layers/fully-connected-layers)
-- [Normalisation layers](derived-types/layers/normalisation-layers)
-- [Pooling layers](derived-types/layers/pooling-layers)
-- [Regularisation layers](derived-types/layers/regularisation-layers)
+- [All layers](Layers)
+- [Convolution layers](convolution-layers)
+- [Fully connected layers](fully-connected-layers)
+- [Normalisation layers](normalisation-layers)
+- [Pooling layers](pooling-layers)
+- [Regularisation layers](regularisation-layers)
 
 </details>
 
 <details><summary>Optimisers</summary>
 
-- [All optimisers](derived-types/optimisers)
-- [Stochastic Gradient Descent](derived-types/optimisers/sgd_optimiser_type)
-- [RMSprop](derived-types/optimisers/rmsprop_optimiser_type)
-- [Adam](derived-types/optimisers/adam_optimiser_type)
-- [AdaGrad](derived-types/optimisers/adagrad_optimiser_type)
+- [All optimisers](optimisers)
+- [Stochastic Gradient Descent](sgd_optimiser_type)
+- [RMSprop](rmsprop_optimiser_type)
+- [Adam](adam_optimiser_type)
+- [AdaGrad](adagrad_optimiser_type)
 
 </details>
 
 <details><summary>Preprocessing</summary>
 
 - [All preprocessing](procedures)
-- [Padding](procedures/pad_data)
-- [Shuffling](procedures/shuffle)
-- [Splitting](procedures/split)
+- [Padding](pad_data)
+- [Shuffling](shuffle)
+- [Splitting](split)
 
 </details>
 
