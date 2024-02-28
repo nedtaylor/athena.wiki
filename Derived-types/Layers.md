@@ -1,12 +1,12 @@
 The following layer types are available:
 
-* [Convolution layers](Convolution_layers)
-* [Fully connected layers](Fully_Connected_layers) (aka dense layers)
-* [Input layers](Input_layers) (automated)
-* [Normalisation layers](Normalisation_layers)
-* [Pooling layers](Pooling_layers)
-* [Regularisation layers](Regularisation_layers)
-* [Reshaping layers](Reshaping_layers) (automatic)
+* [Convolution layers](Convolution-layers)
+* [Fully connected layers](Fullyonnected-layers) (aka dense layers)
+* [Input layers](Input-layers) (automated)
+* [Normalisation layers](Normalisation-layers)
+* [Pooling layers](Pooling-layers)
+* [Regularisation layers](Regularisation-layers)
+* [Reshaping layers](Reshaping-layers) (automatic)
 
 ## List of all layers
 
