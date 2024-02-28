@@ -27,7 +27,7 @@ This layer normalises over samples within a batch to improve stability of data.
 * **gamma_init_std**: The standard deviation of initial gamma values (for gaussian random initialisation).
 * **beta_init_mean**: The mean of initial beta values (for gaussian random initialisation).
 * **beta_init_std**: The standard deviation of initial beta values (for gaussian random initialisation).
-* **kernel_initialiser**: Initialiser for the kernel weights, i.e. gamma (see [Initialisers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/initialisers)).
-* **bias_initialiser**: Initialiser for the biases, i.e. beta (see [Initialisers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/initialisers)).
-* **moving_mean_initialiser**: Initialiser for the moving mean, for momentum-based learning (see [Initialisers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/initialisers)).
-* **moving_variance_initialiser**: Initialiser for the moving variance, for momentum-based learning (see [Initialisers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/initialisers)).
+* **kernel_initialiser**: Initialiser for the kernel weights, i.e. gamma (see [Initialisers](initialisers)).
+* **bias_initialiser**: Initialiser for the biases, i.e. beta (see [Initialisers](initialisers)).
+* **moving_mean_initialiser**: Initialiser for the moving mean, for momentum-based learning (see [Initialisers](initialisers)).
+* **moving_variance_initialiser**: Initialiser for the moving variance, for momentum-based learning (see [Initialisers](initialisers)).
