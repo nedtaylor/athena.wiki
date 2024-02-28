@@ -42,5 +42,3 @@
 [**Initialisers**](initialisers)\
 [**Activation functions**](activation-functions)
 
-
-### [Sidebar](\_sidebar)
