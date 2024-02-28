@@ -10,7 +10,7 @@ base_optimiser_type(
 
 The `base_optimiser_type` derived type provides a data structure that contains all optimisation/learning parameters for a network model. Most simply, it defines the learning rate for the model.
 
-This type is the most basic method, applying a learning rate only. For extended/more intricate methods, refer to the [Optimisers](https://git.exeter.ac.uk/hepplestone/athena/-/wikis/Derived-types/Optimisers) page.
+This type is the most basic method, applying a learning rate only. For extended/more intricate methods, refer to the [Optimisers](Optimisers) page.
 
 #### Arguments
 
