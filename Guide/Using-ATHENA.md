@@ -45,7 +45,7 @@ We then need to initialise the learning rate parameter within the optimiser.
 optimiser % learning_rate = 0.01
 ```
 
-For a more detailed description for the optimiser derived type and its parameters can be found [here](guide/learning-parameters).
+For a more detailed description for the optimiser derived type and its parameters can be found [here](learning-parameters).
 
 We now have the minimum of what is needed to compile our network.
 
@@ -87,9 +87,9 @@ Having followed this guide, one should be able to set up, train and print, and t
 
 There exists a set of procedures available for data preprocessing/preparation in the the ATHENA library. These include:
 
-* [`shuffle`](procedures/shuffle)
-* [`split`](procedures/split)
-* [`pad_data`](procedures/pad_data) 
+* [`shuffle`](shuffle)
+* [`split`](split)
+* [`pad_data`](pad_data) 
 * linear_renormalise
 * renormalise_norm
 * renormalise_sum
