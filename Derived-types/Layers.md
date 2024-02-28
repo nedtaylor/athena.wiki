@@ -1,7 +1,7 @@
 The following layer types are available:
 
 * [Convolution layers](Convolution-layers)
-* [Fully connected layers](Fullyonnected-layers) (aka dense layers)
+* [Fully connected layers](Fully-connected-layers) (aka dense layers)
 * [Input layers](Input-layers) (automated)
 * [Normalisation layers](Normalisation-layers)
 * [Pooling layers](Pooling-layers)
