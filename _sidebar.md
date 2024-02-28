@@ -44,5 +44,3 @@
 
 
 ### [Sidebar](\_sidebar)
-
-##### [All pages](pages)
