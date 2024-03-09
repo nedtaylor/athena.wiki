@@ -10,7 +10,7 @@ full_layer_type(
 )
 ```
 
-The `full_layer_type` derived type provides a 2D convolution layer (e.g. spatial convolution over areas).
+The `full_layer_type` derived type provides a fully-connected (aka dense) layer. The layer contains `num_inputs` number of input features.
 
 This layer creates a fully- (densely-) connected layer, a standard neural network layer.
 
