@@ -19,7 +19,7 @@ batchnorm1d_layer_type(
 
 **THIS LAYER TYPE WILL ONLY BE AVAILABLE IN VERSION 1.3.0 AND LATER**
 
-The `batchnorm1d_layer_type` derived type provides 1D and 2D batch normalisation layer. If `input_shape` is rank 1 (or only `num_channels` or `num_inputs` is given), then the input and output data shape will be CxB, where C = number of channels/inputs, and B = batch size. If `input_shape` is rank 2 (or both `num_channels` and `num_inputs` is given), then the input and output data shape will be IxCxB, where I = number of features per channel, C = number of channels, and B = batch size.
+The `batchnorm1d_layer_type` derived type provides 0D and 1D batch normalisation layer. If `input_shape` is rank 1 (or only `num_channels` or `num_inputs` is given), then the input and output data shape will be CxB, where C = number of channels/inputs, and B = batch size. If `input_shape` is rank 2 (or both `num_channels` and `num_inputs` is given), then the input and output data shape will be IxCxB, where I = number of features per channel, C = number of channels, and B = batch size.
 
 This layer normalises over samples within a batch to improve stability of data.
 
