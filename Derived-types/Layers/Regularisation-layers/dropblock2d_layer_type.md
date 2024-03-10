@@ -1,6 +1,7 @@
 ```plaintext
 dropblock2d_layer_type(
-   input_shape=None,
+   input_shape,
+   batch_size,
    rate,
    block_size
 )
@@ -13,5 +14,6 @@ This layer creates a DropBlock layer that applies a mask to the input data to dr
 #### Arguments
 
 * **input_shape**: The shape of the input data for one sample. This is required only if this layer is the first (non-input) layer of the network.
+* **batch_size**: Integer. The number samples in a batch. This is optional (the enclosing network structure can handle it instead).
 * **rate**: A real scalar. The average rate (fraction) of data that is to be dropped.
 * **block_size**: An integer scalar. The block width. Currently, blocks are constrained to the same with and depth.
