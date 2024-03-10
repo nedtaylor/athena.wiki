@@ -1,6 +1,7 @@
 ```plaintext
 batchnorm2d_layer_type(
-   input_shape=None,
+   input_shape,
+   batch_size,
    momentum=0.99,
    epsilon=0.001,
    gamma_init_mean=1.0,
@@ -21,6 +22,7 @@ This layer normalises over samples within a batch to improve stability of data.
 #### Arguments
 
 * **input_shape**: The shape of the input data for one sample. This is required only if this layer is the first (non-input) layer of the network.
+* **batch_size**: Integer. The number samples in a batch. This is optional (the enclosing network structure can handle it instead).
 * **momentum**: A real scalar. Defines the speed at which learning is performed.
 * **epsilon**: A real scalar. A small positive number that is used to avoid division by zero.
 * **gamma_init_mean**: The mean of initial gamma values (for gaussian random initialisation).
