@@ -1,6 +1,7 @@
 ```plaintext
 conv3d_layer_type(
-   input_shape=None,
+   input_shape,
+   batch_size,
    num_filters=32,
    kernel_size=3,
    stride=1,
@@ -20,6 +21,7 @@ This layer creates a convolution kernel that is convolved with the layer input t
 #### Arguments
 
 * **input_shape**: The shape of the input data for one sample. This is required only if this layer is the first (non-input) layer of the network.
+* **batch_size**: Integer. The number samples in a batch. This is not required, only optional (the enclosing network structure can handle it instead).
 * **num_filters**: Integer. The number of output filters in the convolution (i.e. the number of output channels).
 * **kernel_size**: An integer or 1D-array of 3 integers. Specifies the height, width and depth of the convolution kernel. Providing a scalar integer specifies the same value for all dimensions. `Default = 3`.
 * **stride**: An integer or 1D-array of 3 integers. Specifies the strides of the convolution along each spatial dimension. Providing a scalar integer specifies the same value for all dimensions. `Default = 1`.
