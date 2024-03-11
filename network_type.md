@@ -32,6 +32,7 @@ In doing so, the individual layers of the network model need to be added using t
 The `network_type` contains multiple procedures. Most are not needed for user handling. A list of the procedures expected to be handled externally can be found below.
 
 ***
+### `print` procedure
 ```
 network_type%print(file)
 ```
@@ -40,6 +41,7 @@ Prints the network to a file.
 * **file**: output filename
 
 ***
+### `read` procedure
 ```
 network_type%read(file)
 ```
@@ -48,6 +50,7 @@ Reads the network from a file.
 * **file**: input filename
 
 ***
+### `add` procedure
 ```
 network_type%add(layer)
 ```
@@ -56,12 +59,14 @@ Appends a layer to the network.
 * **layer**: `base_layer_type` instance
 
 ***
+### `reset` procedure
 ```
 network_type%reset()
 ```
 Resets the network, i.e. clears all contained data.
 
 ***
+### `compile` procedure
 ```
 network_type%compile(optimiser, loss_method=None, metrics="loss", batch_size=1, verbose=0)
 ```
@@ -74,6 +79,7 @@ Compiles the network, initialises all contained elements.
 * **verbose**: Optional, integer. Verbosity level.
 
 ***
+### `train` procedure
 ```
 network_type%train(
                    input, output,
@@ -97,6 +103,7 @@ Trains the network on input and output data.
 * **verbose**: Optional, integer. Verbosity level.
 
 ***
+### `test` procedure
 ```
 network_type%test(
                    input, output,
@@ -113,6 +120,26 @@ Tests the network on input and output data.
 * **verbose**: Optional, integer. Verbosity level.
 
 ***
+### `predict` procedure
+```
+network_type%test(
+                   input,
+                   addit_input=None, addit_layer=None,
+                   verbose=0
+)
+```
+Predicts output data using the trained network based on the provided input data.
+#### Arguments
+* **input**: Real. Input data.
+* **addit_input**: Optional, 2D array (features x samples). Additional input data.
+* **addit_layer**: Optional, integer. Layer at which to insert the additional input data.
+* **verbose**: Optional, integer. Verbosity level.
+#### Returns
+A rank 2 array (outputs x samples) of predictions.
+
+
+***
+### `forward` procedure
 ```
 network_type%forward(input, addit_input=None, layer=None)
 ```
@@ -123,6 +150,7 @@ Performs one forward propagation of the input data through the entire network.
 * **layer**: Optional, integer. Layer at which to insert the additional input data.
 
 ***
+### `backward` procedure
 ```
 network_type%backward(input, output)
 ```
