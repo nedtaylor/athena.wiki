@@ -10,7 +10,7 @@ Now, we have access to the network model, data augmentation/normalisation proced
 
 # Model initialising
 
-To initialise a model, we need to initialise a `network_type` derived type variable. From here onwards, we will use the `network` as the name for the model variable. In our variable initialisation we need the following statement:
+To initialise a model, we need to initialise a [`network_type`](network_type) derived type variable. From here onwards, we will use the `network` as the name for the model variable. In our variable initialisation we need the following statement:
 
 ```plaintext
 type(network_type) :: network
