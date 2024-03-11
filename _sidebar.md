@@ -40,5 +40,5 @@
 </details>
 
 [**Initialisers**](initialisers)\
-[**Activation functions**](activation-functions)
-
+[**Activation functions**](activation-functions)\
+[**Derived types**](derived-types)
