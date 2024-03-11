@@ -34,7 +34,7 @@ The `network_type` contains multiple procedures. Most are not needed for user ha
 ***
 ### `print` procedure
 ```
-network_type%print(file)
+call network_type%print(file)
 ```
 Prints the network to a file.
 #### Arguments
@@ -43,7 +43,7 @@ Prints the network to a file.
 ***
 ### `read` procedure
 ```
-network_type%read(file)
+call network_type%read(file)
 ```
 Reads the network from a file.
 #### Arguments
@@ -52,7 +52,7 @@ Reads the network from a file.
 ***
 ### `add` procedure
 ```
-network_type%add(layer)
+call network_type%add(layer)
 ```
 Appends a layer to the network.
 #### Arguments
@@ -61,14 +61,14 @@ Appends a layer to the network.
 ***
 ### `reset` procedure
 ```
-network_type%reset()
+call network_type%reset()
 ```
 Resets the network, i.e. clears all contained data.
 
 ***
 ### `compile` procedure
 ```
-network_type%compile(optimiser, loss_method=None, metrics="loss", batch_size=1, verbose=0)
+call network_type%compile(optimiser, loss_method=None, metrics="loss", batch_size=1, verbose=0)
 ```
 Compiles the network, initialises all contained elements.
 #### Arguments
@@ -81,12 +81,12 @@ Compiles the network, initialises all contained elements.
 ***
 ### `train` procedure
 ```
-network_type%train(
-                   input, output,
-                   num_epochs, batch_size,
-                   addit_input=None, addit_layer=None,
-                   plateau_threshold=0.01, shuffle_batches=.true.,
-                   batch_print_step=20, verbose=0
+call network_type%train(
+                        input, output,
+                        num_epochs, batch_size,
+                        addit_input=None, addit_layer=None,
+                        plateau_threshold=0.01, shuffle_batches=.true.,
+                        batch_print_step=20, verbose=0
 )
 ```
 Trains the network on input and output data.
@@ -105,10 +105,10 @@ Trains the network on input and output data.
 ***
 ### `test` procedure
 ```
-network_type%test(
-                   input, output,
-                   addit_input=None, addit_layer=None,
-                   verbose=0
+call network_type%test(
+                       input, output,
+                       addit_input=None, addit_layer=None,
+                       verbose=0
 )
 ```
 Tests the network on input and output data.
@@ -122,10 +122,10 @@ Tests the network on input and output data.
 ***
 ### `predict` procedure
 ```
-network_type%test(
-                   input,
-                   addit_input=None, addit_layer=None,
-                   verbose=0
+network_type%predict(
+                     input,
+                     addit_input=None, addit_layer=None,
+                     verbose=0
 )
 ```
 Predicts output data using the trained network based on the provided input data.
@@ -141,7 +141,7 @@ A rank 2 array (outputs x samples) of predictions.
 ***
 ### `forward` procedure
 ```
-network_type%forward(input, addit_input=None, layer=None)
+call network_type%forward(input, addit_input=None, layer=None)
 ```
 Performs one forward propagation of the input data through the entire network.
 #### Arguments
@@ -152,7 +152,7 @@ Performs one forward propagation of the input data through the entire network.
 ***
 ### `backward` procedure
 ```
-network_type%backward(input, output)
+call network_type%backward(input, output)
 ```
 Performs one backward propagation of the input data through the entire network.
 #### Arguments
