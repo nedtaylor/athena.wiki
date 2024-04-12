@@ -20,7 +20,7 @@ Split is an interface to multiple procedures, depending on the types, and whethe
 
 #### Arguments
 
-* **data**: An integer or real array of dimensions n (n=1..5). The input features dataset.
+* **data**: An integer or real array of dimensions n (n=3 or 5). The input features dataset.
 * **label**: An integer or real array of dimension 1. The input dataset labels (expected output).
 * **left_data**: Output left split of `data`.
 * **right_data**: Output right split of `data`.
