@@ -6,6 +6,7 @@ split(
    right_data,
    left_label,
    right_label,
+   dim,
    left_size,
    right_size,
    shuffle=.false.,
@@ -26,6 +27,7 @@ Split is an interface to multiple procedures, depending on the types, and whethe
 * **right_data**: Output right split of `data`.
 * **left_label**: Output left split of `label`.
 * **right_label**: Output right split of `label`.
+* **dim**: Dimension along which to split data (i.e. the sample index dimension).
 * **left_size**: Fractional size of left data split. **WARNING:** only provide `left_size` or `right_size`. If both are provided and do not sum to 1, `right_size` will be readjusted to meet this criteria.
 * **right_size**: Fractional size of right data split. **WARNING:** only provide `left_size` or `right_size`. If both are provided and do not sum to 1, `right_size` will be readjusted to meet this criteria
 * **shuffle**: Boolean whether to shuffle dataset.
