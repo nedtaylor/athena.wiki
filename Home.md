@@ -1,5 +1,11 @@
 ATHENA is a Fortran library aimed at providing 2D and 3D convolutional neural networks in Fortran.
 
+> **_NOTE:_** 
+__This documentation is outdated__ (made for version 1.3.1 and below).
+For up-to-date documentation (version 2 and above), refer to the [Read*the*Docs](https://athena-fortran.readthedocs.io/en/latest/).
+
+----
+
 The ATHENA library, once [[installed|Installation]] and pointed to in the compilation command, can be loaded by including:
 
 ```plaintext
